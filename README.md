@@ -39,7 +39,7 @@ and confirmation times (stored in the Uno's EEPROM).
 ## Code graph
 An interactive knowledge graph of the firmware, tools, dashboard and docs (built with [graphify](https://github.com/Graphify-Labs/graphify);
 functions, files, concepts and how they connect, grouped into communities):
-**https://skillshub-electronics.github.io/smart-fog-detector-and-illumination-v1/graph/**
+**https://khoirulabdulloh.github.io/smart-fog-detector-and-illumination-v1/graph/**
 (the page is `docs/graph/index.html`; to serve it yourself enable GitHub Pages: *Settings > Pages > Deploy from branch > `main` / `/docs`*).
 
 ## Status
